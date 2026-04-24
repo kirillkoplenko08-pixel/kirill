@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Методы защиты - Web Security Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Web Security Guide</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="threats.html">Угрозы</a></li>
+                <li><a href="protection.html">Методы защиты</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Методы защиты веб-сайтов</h2>
+        
+        <section id="https-ssl">
+            <h3>HTTPS / SSL</h3>
+            <p><strong>Как работает:</strong> HTTPS шифрует данные между браузером и сервером с помощью SSL-сертификата.</p>
+            <p><strong>Зачем нужен:</strong> Защищает от перехвата данных, повышает доверие пользователей.</p>
+            <p><strong>Пример:</strong> Сайт использует https:// вместо http://, и браузер показывает замочек.</p>
+        </section>
+        
+        <section id="strong-passwords">
+            <h3>Надежные пароли</h3>
+            <p><strong>Как работает:</strong> Пароли должны быть длинными, содержать буквы, цифры и символы, уникальными для каждого аккаунта.</p>
+            <p><strong>Зачем нужен:</strong> Предотвращает взлом паролей через угадывание или brute-force.</p>
+            <p><strong>Пример:</strong> Пароль "P@ssw0rd2023!" вместо "123456".</p>
+        </section>
+        
+        <section id="captcha">
+            <h3>CAPTCHA</h3>
+            <p><strong>Как работает:</strong> CAPTCHA требует от пользователя выполнить задачу, которую трудно автоматизировать, например, распознать текст или изображения.</p>
+            <p><strong>Зачем нужен:</strong> Предотвращает автоматизированные атаки, такие как спам или brute-force.</p>
+            <p><strong>Пример:</strong> "Введите символы с изображения" перед отправкой формы.</p>
+        </section>
+        
+        <section id="data-filtering">
+            <h3>Фильтрация данных</h3>
+            <p><strong>Как работает:</strong> Входные данные проверяются и очищаются от вредоносного кода перед обработкой.</p>
+            <p><strong>Зачем нужен:</strong> Предотвращает инъекции, такие как SQL или XSS.</p>
+            <p><strong>Пример:</strong> Экранирование специальных символов в SQL-запросах.</p>
+        </section>
+        
+        <section id="backup">
+            <h3>Резервное копирование (Backup)</h3>
+            <p><strong>Как работает:</strong> Регулярное создание копий данных и кода сайта на отдельном хранилище.</p>
+            <p><strong>Зачем нужен:</strong> Позволяет восстановить сайт после атаки или сбоя.</p>
+            <p><strong>Пример:</strong> Ежедневный бэкап базы данных и файлов на облачное хранилище.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Web Security Guide</p>
+    </footer>
+</body>
+</html>
